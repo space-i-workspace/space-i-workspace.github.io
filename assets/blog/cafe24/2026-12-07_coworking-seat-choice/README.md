@@ -1,7 +1,7 @@
 # 코워킹스페이스 자유석·지정석, 공용사무실 고르기 | 서초 양재 공유오피스 공간i
 
 - 게시판: 카페24 사업정보 게시판
-- 글 주소: (게시 후 기록)
+- 글 주소: https://spaceicowork.cafe24.com/article/%EC%82%AC%EC%97%85%EC%A0%95%EB%B3%B4-%EA%B2%8C%EC%8B%9C%ED%8C%90/5/23/
 - 사진 9장 (공용 폴더 assets/blog/photos/):
 
   - 01 → photos/66d0a40b855f.jpg — 13층 창가 쪽 부스 좌석에서 노트북 업무
