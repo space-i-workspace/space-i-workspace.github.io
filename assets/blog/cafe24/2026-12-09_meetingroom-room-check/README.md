@@ -1,7 +1,7 @@
 # 강남 회의실 대여 전 방 안 체크 6가지, 서초 회의실 | 양재 공유오피스 공간i
 
 - 게시판: 카페24 사업정보 게시판
-- 글 주소: (게시 후 기록)
+- 글 주소: https://spaceicowork.cafe24.com/article/%EC%82%AC%EC%97%85%EC%A0%95%EB%B3%B4-%EA%B2%8C%EC%8B%9C%ED%8C%90/5/25/
 - 사진 11장 (공용 폴더 assets/blog/photos/):
 
   - 01 → photos/9c81c29bd813.jpg — 대형 화면이 걸린 카페공간 긴 테이블에서 노트북 미팅
