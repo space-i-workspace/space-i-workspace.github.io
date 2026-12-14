@@ -1,7 +1,7 @@
 # 양재스튜디오 시간당 9,900원, 서초 유튜브스튜디오 | 양재 공유오피스 공간i
 
 - 게시판: 카페24 사업정보 게시판
-- 글 주소: (게시 후 기록)
+- 글 주소: https://spaceicowork.cafe24.com/article/%EC%82%AC%EC%97%85%EC%A0%95%EB%B3%B4-%EA%B2%8C%EC%8B%9C%ED%8C%90/5/27/
 - 사진 12장 (공용 폴더 assets/blog/photos/):
 
   - 01 → photos/210b239d0613.jpg — 유튜브실에서 조명과 휴대폰으로 촬영하는 모습
