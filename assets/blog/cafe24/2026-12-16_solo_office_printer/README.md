@@ -1,7 +1,7 @@
 # 1인 사무실 프린터 살까? 서초 1인 공유오피스 OA존 | 양재 공유오피스 공간i
 
 - 게시판: 카페24 사업정보 게시판
-- 글 주소: (게시 후 기록)
+- 글 주소: https://spaceicowork.cafe24.com/article/%EC%82%AC%EC%97%85%EC%A0%95%EB%B3%B4-%EA%B2%8C%EC%8B%9C%ED%8C%90/5/28/
 - 사진 11장 (공용 폴더 assets/blog/photos/):
 
   - 01 → photos/bd1f0120c923.jpg — 13층 OA존 복합기 앞에서 출력물을 함께 보는 두 사람
