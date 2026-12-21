@@ -1,7 +1,7 @@
 # 비상주 오피스 라운지 무료? 서울 서초 비상주공유오피스 | 양재 공유오피스 공간i
 
 - 게시판: 카페24 사업정보 게시판
-- 글 주소: (게시 후 기록)
+- 글 주소: https://spaceicowork.cafe24.com/article/%EC%82%AC%EC%97%85%EC%A0%95%EB%B3%B4-%EA%B2%8C%EC%8B%9C%ED%8C%90/5/29/
 - 사진 9장 (공용 폴더 assets/blog/photos/):
 
   - 01 → photos/a069386897dd.jpg — 13층 카페 라운지 파란 소파 자리에서 노트북으로 일하는 모습
