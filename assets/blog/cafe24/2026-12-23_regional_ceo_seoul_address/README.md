@@ -1,7 +1,7 @@
 # 지방 거주 OK? 공유오피스사업자등록, 서울 사업자주소 | 양재 공유오피스 공간i
 
 - 게시판: 카페24 사업정보 게시판
-- 글 주소: (게시 후 기록)
+- 글 주소: https://spaceicowork.cafe24.com/article/%EC%82%AC%EC%97%85%EC%A0%95%EB%B3%B4-%EA%B2%8C%EC%8B%9C%ED%8C%90/5/30/
 - 사진 7장 (공용 폴더 assets/blog/photos/):
 
   - 01 → photos/1e868f8cc02e.jpg — 13층 카페테리아 대형 화면 앞에서 이야기 나누는 두 사람
