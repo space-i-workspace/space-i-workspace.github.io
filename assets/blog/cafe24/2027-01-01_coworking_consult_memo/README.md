@@ -1,7 +1,7 @@
 # 1인공유오피스 상담 전 메모 6가지, 공용사무실 고르기 | 서초 양재 공간i
 
 - 게시판: 카페24 사업정보 게시판
-- 글 주소: (게시 후 기록)
+- 글 주소: https://spaceicowork.cafe24.com/article/%EC%82%AC%EC%97%85%EC%A0%95%EB%B3%B4-%EA%B2%8C%EC%8B%9C%ED%8C%90/5/32/
 - 사진 7장 (공용 폴더 assets/blog/photos/):
 
   - 01 → photos/ed717ccab656.jpg — 초록 식물 아래 독립부스 좌석에서 노트북으로 일하는 모습
